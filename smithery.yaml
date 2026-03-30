@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      SHOPIFY_STORE:
+        type: string
+        description: "Shopify store subdomain (e.g., 'my-store' from my-store.myshopify.com)"
+      SHOPIFY_ACCESS_TOKEN:
+        type: string
+        description: "Shopify Admin API access token"
+      TRUSS_LICENSE_KEY:
+        type: string
+        description: "License key for Pro features (optional)"
+    required:
+      - SHOPIFY_STORE
+      - SHOPIFY_ACCESS_TOKEN
