@@ -1,7 +1,7 @@
 {
   "name": "truss-shopify-mcp",
-  "version": "1.0.0",
-  "description": "Shopify Operations Hub for Claude Code \u2014 manage products, orders, inventory, and analytics via MCP",
+  "version": "1.0.1",
+  "description": "Shopify Operations Hub for Claude Code — manage products, orders, inventory, and analytics via MCP",
   "type": "module",
   "bin": {
     "truss-shopify": "./dist/index.js"
@@ -14,14 +14,23 @@
   },
   "keywords": [
     "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "shopify",
     "ecommerce",
+    "e-commerce",
     "products",
     "orders",
     "inventory",
     "analytics",
     "claude",
-    "claude-code"
+    "claude-code",
+    "cursor",
+    "ai",
+    "ai-agent",
+    "agent",
+    "store",
+    "tool"
   ],
   "author": "TRUSS",
   "license": "MIT",
