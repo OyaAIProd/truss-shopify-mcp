@@ -1,7 +1,7 @@
 {
   "name": "truss-shopify-mcp",
   "version": "1.0.0",
-  "description": "Shopify Operations Hub for Claude Code — manage products, orders, inventory, and analytics via MCP",
+  "description": "Shopify Operations Hub for Claude Code \u2014 manage products, orders, inventory, and analytics via MCP",
   "type": "module",
   "bin": {
     "truss-shopify": "./dist/index.js"
@@ -34,5 +34,6 @@
     "tsx": "^4.19.0",
     "@types/better-sqlite3": "^7.6.0",
     "@types/node": "^22.0.0"
-  }
+  },
+  "mcpName": "io.github.claw-factory/truss-shopify-mcp"
 }
