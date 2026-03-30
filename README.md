@@ -1,5 +1,7 @@
 # TRUSS Shopify Operations Hub
 
+[![SafeSkill 80/100](https://img.shields.io/badge/SafeSkill-80%2F100_Passes%20with%20Notes-yellow)](https://safeskill.dev/scan/claw-factory-truss-shopify-mcp)
+
 MCP server for managing Shopify stores from Claude Code. List products, track orders, update inventory, fulfill shipments, generate AI descriptions, and analyze sales — all from your AI coding assistant.
 
 ## Quick Start
