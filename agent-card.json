@@ -1,0 +1,98 @@
+{
+  "name": "TRUSS Shopify MCP — Store Operations Hub",
+  "description": "Shopify store management for AI agents. List products, track orders, update inventory, fulfill shipments, generate AI descriptions, and analyze sales — all from your AI coding assistant.",
+  "version": "1.0.0",
+  "documentationUrl": "https://github.com/claw-factory/truss-shopify-mcp#readme",
+  "provider": {
+    "organization": "TRUSS / claw-factory",
+    "url": "https://claw-factory.github.io/truss-site"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://claw-factory.github.io/truss-site/a2a/v1",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "extendedAgentCard": false
+  },
+  "securitySchemes": {
+    "bearer": {
+      "type": "http",
+      "scheme": "bearer",
+      "description": "TRUSS license key — required for Shopify store access"
+    }
+  },
+  "security": [{"bearer": []}],
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["application/json"],
+  "pricing": {
+    "free": false,
+    "paid": {
+      "amount": 25,
+      "currency": "USD",
+      "interval": "month",
+      "url": "https://claw-factory.github.io/truss-site"
+    }
+  },
+  "skills": [
+    {
+      "id": "shopify_list_products",
+      "name": "List Products",
+      "description": "Retrieve and filter products from a Shopify store with pagination",
+      "tags": ["shopify", "products", "ecommerce"],
+      "examples": ["List all active products with low inventory"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "shopify_track_orders",
+      "name": "Track Orders",
+      "description": "Retrieve order status, fulfillment details, and shipping information",
+      "tags": ["shopify", "orders", "fulfillment"],
+      "examples": ["Show me all unfulfilled orders from the past 7 days"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "shopify_update_inventory",
+      "name": "Update Inventory",
+      "description": "Adjust inventory levels for products and variants across locations",
+      "tags": ["shopify", "inventory", "operations"],
+      "examples": ["Update inventory for SKU ABC-123 to 50 units"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "shopify_fulfill_orders",
+      "name": "Fulfill Orders",
+      "description": "Mark orders as fulfilled, add tracking numbers, and send fulfillment notifications",
+      "tags": ["shopify", "fulfillment", "shipping"],
+      "examples": ["Fulfill order #1234 with tracking number 1Z999AA10123456784"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "shopify_generate_description",
+      "name": "Generate Product Description",
+      "description": "Generate AI-powered product descriptions optimized for conversion and SEO",
+      "tags": ["shopify", "copywriting", "ai", "seo"],
+      "examples": ["Write a product description for a handmade leather wallet"],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/plain"]
+    },
+    {
+      "id": "shopify_sales_analysis",
+      "name": "Sales Analysis",
+      "description": "Analyze sales trends, revenue metrics, and product performance over time",
+      "tags": ["shopify", "analytics", "reporting"],
+      "examples": ["Show me top-selling products by revenue this month"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
+    }
+  ]
+}
